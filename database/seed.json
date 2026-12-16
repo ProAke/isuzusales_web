@@ -1,0 +1,405 @@
+{
+  "settings": [
+    { "skey": "site_name", "svalue": "ISUZU SALES – กลุ่มชลบุรีอีซูซุ" },
+    { "skey": "site_tagline", "svalue": "ศูนย์จำหน่ายและบริการอีซูซุอย่างเป็นทางการ – ชลบุรี กรุงเทพฯ และระยอง" },
+    { "skey": "hero_image", "svalue": "https://static.wixstatic.com/media/071634_aa50931532ea4a67b34eecc8d9ba1c0d~mv2.jpg" },
+    { "skey": "hero_title", "svalue": "อีซูซุทุกรุ่น พร้อมข้อเสนอที่คุ้มค่าที่สุด" },
+    { "skey": "hero_subtitle", "svalue": "รถปิกอัพ D-Max • รถอเนกประสงค์ MU-X • รถบรรทุก – พร้อมศูนย์บริการมาตรฐานอีซูซุ" },
+    { "skey": "showroom_phone", "svalue": "038-386-691-710" },
+    { "skey": "showroom_phone_raw", "svalue": "038386917" },
+    { "skey": "service_phone", "svalue": "089-245-3861" },
+    { "skey": "service_phone_raw", "svalue": "0892453861" },
+    { "skey": "sales_hours", "svalue": "จันทร์ – เสาร์ 08:30 – 17:00 น." },
+    { "skey": "service_hours", "svalue": "อาทิตย์ 08:30 – 17:00 น." },
+    { "skey": "repair_hours", "svalue": "07:00 น. เป็นต้นไป" },
+    { "skey": "line_id", "svalue": "@cisisuzu" },
+    { "skey": "line_url", "svalue": "https://line.me/R/ti/p/@qpn6186n" },
+    { "skey": "facebook_url", "svalue": "https://www.facebook.com/cisisuzu" },
+    { "skey": "youtube_url", "svalue": "https://www.youtube.com/channel/UC2-DPfXrVnBj58e0titwG5A" },
+    { "skey": "messenger_url", "svalue": "https://m.me/cisisuzu" },
+    { "skey": "address", "svalue": "46/2 หมู่ 7 เสม็ด-อ่างศิลา ซอย 10 อ.เมือง จ.ชลบุรี 20130" },
+    { "skey": "map_image", "svalue": "https://static.wixstatic.com/media/071634_c1fadbefbef4456ca7a070ddb8b69aaa~mv2.png" },
+    { "skey": "copyright", "svalue": "สงวนลิขสิทธิ์ © 2022–2026 บริษัท กลุ่มชลบุรีอีซูซุ จำกัด" },
+    { "skey": "about_text", "svalue": "กลุ่มชลบุรีอีซูซุ เป็นผู้จำหน่ายรถยนต์อีซูซุอย่างเป็นทางการ ครอบคลุมพื้นที่ชลบุรี กรุงเทพมหานคร และระยอง ประกอบด้วยบริษัท ชลบุรีอีซูซุเซลส์ จำกัด บริษัท อีซูซุกรุงเทพเซลส์ จำกัด และบริษัท ระยองอีซูซุเซลส์ จำกัด โดยให้บริการครบวงจร ทั้งจำหน่ายรถยนต์ใหม่ ศูนย์บริการซ่อมบำรุง อะไหล่แท้อีซูซุ และบริการสินเชื่อ เพื่อส่งมอบประสบการณ์ที่ดีที่สุดให้แก่ลูกค้าทุกท่าน" }
+  ],
+  "vehicles": [
+    {
+      "category": "pickup",
+      "name": "All New Isuzu D-Max Hi-Lander 4 Doors",
+      "slug": "d-max-hilander-4doors",
+      "tagline": "ปิกอัพสปอร์ต 4 ประตู นั่งสบาย ครบครัน",
+      "description": "รถปิกอัพดีไซน์โฉบเฉี่ยว กับห้องโดยสารกว้างขวาง 4 ประตู เครื่องยนต์อีซูซุไดเร็กเทคโนโลยี ประหยัดน้ำมันและทรงพละกำลัง เหมาะทั้งการใช้งานและไลฟ์สไตล์ของทุกคนในครอบครัว",
+      "image_url": "https://static.wixstatic.com/media/37b798_fd765b699afc43c19abef1a7fdb35256~mv2.jpg",
+      "price_from": null,
+      "is_featured": 1,
+      "sort_order": 1
+    },
+    {
+      "category": "pickup",
+      "name": "All New Isuzu D-Max Hi-Lander 2 Doors",
+      "slug": "d-max-hilander-2doors",
+      "tagline": "ปิกอัพแค็บกลาง คล่องตัว แกร่งทุกเส้นทาง",
+      "description": "รถปิกอัพแค็บ 2 ประตู ตอบโจทย์การใช้งานหนัก พร้อมความแกร่งทนทานตามแบบฉบับอีซูซุ ดูแลรักษาง่าย คุ้มค่าทุกการลงทุน",
+      "image_url": "https://static.wixstatic.com/media/37b798_fdc89be609ec480dab9cf8631712c951~mv2.jpg",
+      "price_from": null,
+      "is_featured": 1,
+      "sort_order": 2
+    },
+    {
+      "category": "pickup",
+      "name": "Isuzu D-Max V-Cross",
+      "slug": "d-max-vcross",
+      "tagline": "ปิกอัพขับเคลื่อน 4 ล้อ พลังเกินตัว",
+      "description": "สายพันธุ์ออฟโรดกับระบบขับเคลื่อน 4 ล้อ แชสซีส์แกร่ง สมรรถนะเหนือชั้น พร้อมลุยทุกเส้นทางและทุกสภาพถนน",
+      "image_url": "https://static.wixstatic.com/media/ff189e_26c5ce24900f49649ca916da5eb77f46~mv2.jpg",
+      "price_from": null,
+      "is_featured": 1,
+      "sort_order": 3
+    },
+    {
+      "category": "pickup",
+      "name": "Isuzu D-Max Spark 2.2",
+      "slug": "d-max-spark-22",
+      "tagline": "คุ้มค่า ผ่อนสบาย ตอบโจทย์งานหนัก",
+      "description": "รถปิกอัพเพื่อการใช้งานที่คุ้มค่า กับเครื่องยนต์ 2.2 ลิตร ตอบโจทย์ทั้งงานบรรทุกและการเดินทางในชีวิตประจำวัน",
+      "image_url": "https://static.wixstatic.com/media/ff189e_52f3c9e584c645ac9359c5ca9886d5a9~mv2.jpg",
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 4
+    },
+    {
+      "category": "pickup",
+      "name": "Isuzu D-Max Maxforce",
+      "slug": "d-max-maxforce",
+      "tagline": "แรงเต็มกำลัง กับชุดแต่ง MAXFORCE",
+      "description": "พิเศษสำหรับสายแต่งรถ กับชุดอุปกรณ์ MAXFORCE ที่เพิ่มทั้งความดุดันและสมรรถนะให้รถปิกอัพอีซูซุของคุณ",
+      "image_url": "https://static.wixstatic.com/media/ff189e_3b372c85400f41659de48aa3367c4b6d~mv2.jpg",
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 5
+    },
+    {
+      "category": "suv",
+      "name": "All New Isuzu MU-X",
+      "slug": "all-new-mu-x",
+      "tagline": "รถอเนกประสงค์ 7 ที่นั่ง หรู นุ่ม เงียบ",
+      "description": "รถอเนกประสงค์ PPV ที่ให้ทั้งความหรูหรา ความสบายตลอดการเดินทาง และความปลอดภัยระดับสูง พร้อมพื้นที่กว้างขวางสำหรับทุกคนในครอบครัว",
+      "image_url": "https://static.wixstatic.com/media/37b798_9d4a3a05adfc4f9cb6a280ade2e94d26~mv2.jpg",
+      "price_from": null,
+      "is_featured": 1,
+      "sort_order": 10
+    },
+    {
+      "category": "suv",
+      "name": "Isuzu MU-X The Peak",
+      "slug": "mu-x-the-peak",
+      "tagline": "รุ่นพิเศษ เต็มสมรรถนะเหนือระดับ",
+      "description": "MU-X รุ่นพิเศษที่มาพร้อมอุปกรณ์อำนวยความสะดวกและดีไซน์ที่โฉบเฉี่ยว สำหรับผู้ที่ต้องการความแตกต่างอย่างมีระดับ",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_28ca77c1f3864a6fb55dcd2c5c4c394c~mv2.jpg",
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 11
+    },
+    {
+      "category": "truck",
+      "name": "Isuzu ELF Cab 4",
+      "slug": "elf-cab4",
+      "tagline": "รถบรรทุกขนาดกลาง คล่องตัวในเมือง",
+      "description": "รถบรรทุกอีซูซุเอลฟ์ แค็บ 4 ประตู เหมาะกับการขนส่งในเมือง ทนทาน ประหยัด และดูแลรักษาง่าย",
+      "image_url": "https://static.wixstatic.com/media/ff189e_7709167b88b84e4290ce8091b0df9676~mv2.jpg",
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 20
+    },
+    {
+      "category": "truck",
+      "name": "Isuzu King of Truck",
+      "slug": "king-of-truck",
+      "tagline": "ราชาแห่งรถบรรทุก งานหนักก็เอาอยู่",
+      "description": "ตระกูลรถบรรทุกอีซูซุสำหรับงานหนัก สมรรถนะสูง ทนทานเป็นเลิศ พร้อมศูนย์บริการและอะไหล่แท้ทั่วประเทศ",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_503ec5ff4f0346bca202110801ee66e5~mv2.jpg",
+      "price_from": null,
+      "is_featured": 1,
+      "sort_order": 21
+    },
+    {
+      "category": "truck",
+      "name": "Isuzu F-Series",
+      "slug": "f-series",
+      "tagline": "รถบรรทุกเพื่อธุรกิจ พลังเหนือระดับ",
+      "description": "รถบรรทุกฟีร์เซรี่ส์ ตอบโจทย์ธุรกิจขนส่งด้วยพละกำลังและความแข็งแกร่ง รองรับน้ำหนักบรรทุกได้อย่างมั่นใจ",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_1f7e2155221147cdb875c17cf7771f78~mv2.jpg",
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 22
+    },
+    {
+      "category": "tractor",
+      "name": "Isuzu GIGA Tractor",
+      "slug": "giga-tractor",
+      "tagline": "หัวลากอีซูซุ จีก้า สำหรับงานขนส่งหนัก",
+      "description": "รถหัวลากอีซูซุจีก้า สำหรับงานขนส่งระยะไกลและงานหนัก ประหยัดเชื้อเพลิง ปลอดภัย พร้อมระบบช่วงล่างที่มั่นใจทุกเส้นทาง",
+      "image_url": null,
+      "price_from": null,
+      "is_featured": 0,
+      "sort_order": 30
+    }
+  ],
+  "promotions": [
+    {
+      "title": "ดอกเบี้ยพิเศษ 1.49% สำหรับ MU-X",
+      "badge": "ดอกเบี้ยพิเศษ 1.49%",
+      "description": "ข้อเสนอพิเศษสำหรับรถอเนกประสงค์ Isuzu MU-X ผ่อนสบาย ดอกเบี้ยต่ำ ค่างวดเริ่มต้นถูกที่สุด",
+      "image_url": "https://static.wixstatic.com/media/ff189e_acfe9649567745e5a2c988f7a3dd45f3~mv2.jpg",
+      "is_active": 1,
+      "sort_order": 1
+    },
+    {
+      "title": "ดอกเบี้ย 0.99% สำหรับ D-Max V-Cross",
+      "badge": "ดอกเบี้ย 0.99%",
+      "description": "เป็นเจ้าของปิกอัพ D-Max V-Cross ได้ง่ายขึ้น กับอัตราดอกเบี้ยพิเศษ 0.99% ผ่อนนานสูงสุด",
+      "image_url": "https://static.wixstatic.com/media/ff189e_26c5ce24900f49649ca916da5eb77f46~mv2.jpg",
+      "is_active": 1,
+      "sort_order": 2
+    },
+    {
+      "title": "ผ่อนเริ่มต้น 4,xxx บาท/เดือน",
+      "badge": "ผ่อนเริ่มต้น 4,xxx บาท",
+      "description": "โปรแรงสำหรับ D-Max Spark 2.2 ดาวน์ต่ำ ผ่อนเบา เหมาะกับทั้งการใช้งานและธุรกิจ",
+      "image_url": "https://static.wixstatic.com/media/ff189e_52f3c9e584c645ac9359c5ca9886d5a9~mv2.jpg",
+      "is_active": 1,
+      "sort_order": 3
+    },
+    {
+      "title": "D-Max MAXFORCE โปรแรงส์แห่งปี",
+      "badge": "โปรแรงส์แห่งปี",
+      "description": "รับข้อเสนอสุดพิเศษพร้อมชุดแต่ง MAXFORCE เมื่อซื้อรถปิกอัพอีซูซุภายในงาน",
+      "image_url": "https://static.wixstatic.com/media/ff189e_3b372c85400f41659de48aa3367c4b6d~mv2.jpg",
+      "is_active": 1,
+      "sort_order": 4
+    },
+    {
+      "title": "รถบรรทุก CAB4S ใหม่ พร้อมข้อเสนอ",
+      "badge": "รถบรรทุกใหม่",
+      "description": "เปิดตัวรถบรรทุก CAB4S ใหม่ กับแพ็กเกจสินเชื่อและบริการหลังการขายแบบครบวงจร",
+      "image_url": "https://static.wixstatic.com/media/ff189e_7709167b88b84e4290ce8091b0df9676~mv2.jpg",
+      "is_active": 1,
+      "sort_order": 5
+    }
+  ],
+  "news": [
+    {
+      "title": "ภาพบรรยากาศกิจกรรมลูกค้าสัมพันธ์",
+      "slug": "customer-relationship-event",
+      "excerpt": "รวมภาพบรรยากาศกิจกรรมลูกค้าสัมพันธ์ของทางโชว์รูม พร้อมมอบข้อเสนอพิเศษให้ลูกค้าที่มาร่วมงาน",
+      "content": "ทางกลุ่มชลบุรีอีซูซุได้จัดกิจกรรมลูกค้าสัมพันธ์ขึ้น เพื่อขอบคุณลูกค้าทุกท่านที่ให้การสนับสนุนมาโดยตลอด ภายในงานมีกิจกรรมร่วมสนุก ตรวจเช็คสภาพรถฟรี และข้อเสนอสุดพิเศษสำหรับผู้ที่สนใจเป็นเจ้าของรถอีซูซุรุ่นต่าง ๆ\n\nลูกค้าที่สนใจสามารถสอบถามรายละเอียดเพิ่มเติมได้ที่โชว์รูมทุกสาขา หรือติดต่อผ่าน LINE @cisisuzu",
+      "image_url": "https://static.wixstatic.com/media/071634_9a7124eb27ab4693a5b8538fc96aaab6~mv2.jpg",
+      "published_at": "2026-11-20 10:00:00",
+      "is_published": 1
+    },
+    {
+      "title": "อีซูซุร่วมออกบูธงานมหกรรมยานยนต์",
+      "slug": "motor-show-booth",
+      "excerpt": "พบกับบูธอีซูซุภายในงานมหกรรมยานยนต์ พร้อมรถครบทุกรุ่นและข้อเสนอพิเศษเฉพาะในงานเท่านั้น",
+      "content": "อีซูซุร่วมออกบูธภายในงานมหกรรมยานยนต์ พบกับรถยนต์ครบทุกรุ่น ทั้งรถปิกอัพ D-Max รถอเนกประสงค์ MU-X และรถบรรทุก พร้อมทีมที่ปรึกษาการขายที่พร้อมให้คำแนะนำ\n\nพิเศษ! ข้อเสนอและของสมนาคุณสำหรับผู้ที่จองรถภายในงานเท่านั้น",
+      "image_url": "https://static.wixstatic.com/media/071634_fc0962ea318043acb337e2e9f12c155e~mv2.jpg",
+      "published_at": "2026-10-15 09:00:00",
+      "is_published": 1
+    },
+    {
+      "title": "กิจกรรมขับขี่ปลอดภัยกับอีซูซุ",
+      "slug": "safe-driving-activity",
+      "excerpt": "กิจกรรมอบรมการขับขี่อย่างปลอดภัย พร้อมทดสอบสมรรถนะรถในเส้นทางจริง",
+      "content": "กลุ่มชลบุรีอีซูซุจัดกิจกรรมอบรมการขับขี่อย่างปลอดภัยให้แก่ลูกค้าและผู้ที่สนใจ พร้อมกิจกรรมทดสอบสมรรถนะรถในเส้นทางจริง เพื่อให้ทุกท่านมั่นใจในทุกการเดินทาง\n\nผู้ที่สนใจร่วมกิจกรรมในครั้งต่อไป สามารถติดตามประกาศได้ทาง Facebook ของเรา",
+      "image_url": "https://static.wixstatic.com/media/071634_a4cdedc27cf04e5786854c4771a5130f~mv2.jpg",
+      "published_at": "2026-09-05 09:00:00",
+      "is_published": 1
+    },
+    {
+      "title": "แนะนำรถปิกอัพ Cab 4 1.9 S ใหม่",
+      "slug": "cab4-19s-new",
+      "excerpt": "แนะนำรถปิกอัพ Isuzu Cab 4 1.9 S ใหม่ ตอบโจทย์งานบรรทุกและความสบายในคันเดียว",
+      "content": "Isuzu Cab 4 1.9 S ใหม่ พร้อมให้สัมผัสแล้วที่โชว์รูมทุกสาขา ด้วยเครื่องยนต์ 1.9 ลิตร ประหยัดน้ำมัน ห้องโดยสารกว้างขวาง และระบบความปลอดภัยครบครัน\n\nท่านสามารถนัดหมายทดลองขับได้ฟรี ผ่านแบบฟอร์มบนเว็บไซต์หรือ LINE @cisisuzu",
+      "image_url": "https://static.wixstatic.com/media/071634_da336d0db2ab4cb395fdc59773090c17~mv2.jpg",
+      "published_at": "2026-08-01 09:00:00",
+      "is_published": 1
+    }
+  ],
+  "branches": [
+    {
+      "name": "ชลบุรีอีซูซุเซลส์ (สำนักงานใหญ่)",
+      "company": "บริษัท ชลบุรีอีซูซุเซลส์ จำกัด",
+      "address": "46/2 หมู่ 7 เสม็ด-อ่างศิลา ซอย 10 ต.เสม็ด อ.เมือง จ.ชลบุรี 20130",
+      "phone_showroom": "038-386-691-710",
+      "phone_service": "089-245-3861",
+      "line_id": "@cisisuzu",
+      "line_url": "https://line.me/R/ti/p/@qpn6186n",
+      "map_url": "https://www.google.com/maps/dir/?api=1&destination=13.829518137495,100.56940833684",
+      "lat": 13.8295181,
+      "lng": 100.5694083,
+      "sales_hours": "จันทร์ – เสาร์ 08:30 – 17:00 น.",
+      "service_hours": "อาทิตย์ 08:30 – 17:00 น.",
+      "repair_hours": "รับแจ้งซ่อม 07:00 น.",
+      "logo_url": "https://static.wixstatic.com/media/071634_28a59cab4e2847799f690b1c30ac1693~mv2.png",
+      "photo_url": "https://static.wixstatic.com/media/071634_bc7dc133d5084bf591006eb49d8532f5~mv2.jpg",
+      "sort_order": 1,
+      "is_active": 1
+    },
+    {
+      "name": "อีซูซุกรุงเทพเซลส์ (สำนักงานใหญ่)",
+      "company": "บริษัท อีซูซุกรุงเทพเซลส์ จำกัด",
+      "address": "1845/1 ถนนพหลโยธิน แขวงลาดยาว เขตจตุจักร กรุงเทพฯ 10900",
+      "phone_showroom": "02-939-7322-24",
+      "phone_service": "092-249-4464",
+      "line_id": "@iksline",
+      "line_url": "https://line.me/R/ti/p/@iksline",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%AD%E0%B8%B5%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B9%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AA%E0%B8%B5%E0%B8%95%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4+%E0%B8%9E%E0%B8%B1%E0%B8%AB%E0%B8%A5%E0%B8%A2%E0%B8%98%E0%B8%B4%E0%B8%99",
+      "lat": null,
+      "lng": null,
+      "sales_hours": "จันทร์ – ศุกร์ 08:30 – 18:00 น.",
+      "service_hours": "อาทิตย์ ปิด",
+      "repair_hours": "รับแจ้งซ่อม 07:00 น.",
+      "logo_url": "https://static.wixstatic.com/media/071634_b277bda02e754dfa9178c67808e2c531~mv2.png",
+      "photo_url": "https://static.wixstatic.com/media/071634_82e17f86a7d14e749b3db93586793c0b~mv2.jpg",
+      "sort_order": 2,
+      "is_active": 1
+    },
+    {
+      "name": "อีซูซุกรุงเทพเซลส์ สาขาบางนา",
+      "company": "บริษัท อีซูซุกรุงเทพเซลส์ จำกัด",
+      "address": "ถนนบางนา-ตราด กรุงเทพฯ",
+      "phone_showroom": "02-751-1606-10",
+      "phone_service": null,
+      "line_id": "@iksline",
+      "line_url": "https://line.me/R/ti/p/@iksline",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%AD%E0%B8%B5%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B9+%E0%B8%9A%E0%B8%87%E0%B8%99%E0%B8%B2",
+      "lat": null,
+      "lng": null,
+      "sales_hours": "จันทร์ – ศุกร์ 08:30 – 18:00 น.",
+      "service_hours": null,
+      "repair_hours": null,
+      "logo_url": "https://static.wixstatic.com/media/071634_b277bda02e754dfa9178c67808e2c531~mv2.png",
+      "photo_url": null,
+      "sort_order": 3,
+      "is_active": 1
+    },
+    {
+      "name": "อีซูซุกรุงเทพเซลส์ สาขาศรีนครินทร์",
+      "company": "บริษัท อีซูซุกรุงเทพเซลส์ จำกัด",
+      "address": "ถนนศรีนครินทร์ กรุงเทพฯ",
+      "phone_showroom": "02-385-6692-96",
+      "phone_service": null,
+      "line_id": "@iksline",
+      "line_url": "https://line.me/R/ti/p/@iksline",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%AD%E0%B8%B5%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B9+%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%99",
+      "lat": null,
+      "lng": null,
+      "sales_hours": "จันทร์ – ศุกร์ 08:30 – 18:00 น.",
+      "service_hours": null,
+      "repair_hours": null,
+      "logo_url": "https://static.wixstatic.com/media/071634_b277bda02e754dfa9178c67808e2c531~mv2.png",
+      "photo_url": null,
+      "sort_order": 4,
+      "is_active": 1
+    },
+    {
+      "name": "อีซูซุกรุงเทพเซลส์ สาขาบางเสาธง",
+      "company": "บริษัท อีซูซุกรุงเทพเซลส์ จำกัด",
+      "address": "บางเสาธง สมุทรปราการ",
+      "phone_showroom": "02-103-3133-39",
+      "phone_service": null,
+      "line_id": "@iksline",
+      "line_url": "https://line.me/R/ti/p/@iksline",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%AD%E0%B8%B5%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B9+%E0%B8%9A%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%87",
+      "lat": null,
+      "lng": null,
+      "sales_hours": "จันทร์ – ศุกร์ 08:30 – 18:00 น.",
+      "service_hours": null,
+      "repair_hours": null,
+      "logo_url": "https://static.wixstatic.com/media/071634_b277bda02e754dfa9178c67808e2c531~mv2.png",
+      "photo_url": null,
+      "sort_order": 5,
+      "is_active": 1
+    },
+    {
+      "name": "ระยองอีซูซุเซลส์ (สำนักงานใหญ่)",
+      "company": "บริษัท ระยองอีซูซุเซลส์ จำกัด",
+      "address": "54/3 หมู่ 3 ต.ทับมา อ.เมือง จ.ระยอง 21000",
+      "phone_showroom": "038-623-862",
+      "phone_service": "088-227-0161",
+      "line_id": "@risisuzu",
+      "line_url": "https://line.me/R/ti/p/@risisuzu",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%87%E0%B8%AD%E0%B8%B5%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B9%E0%B8%8B%E0%B8%B5%E0%B8%95%E0%B9%80%E0%B8%8B%E0%B8%A5%E0%B8%AA%E0%B9%8C",
+      "lat": null,
+      "lng": null,
+      "sales_hours": "จันทร์ – เสาร์ 08:30 – 18:00 น.",
+      "service_hours": "อาทิตย์ 08:30 – 17:00 น.",
+      "repair_hours": "รับแจ้งซ่อม 07:30 น.",
+      "logo_url": "https://static.wixstatic.com/media/071634_5010075fcbb549a5b9856fa94f5f69bd~mv2.png",
+      "photo_url": "https://static.wixstatic.com/media/071634_0f890fa5a1b5450d9989aee0262b4ead~mv2.jpg",
+      "sort_order": 6,
+      "is_active": 1
+    }
+  ],
+  "products": [
+    {
+      "name": "ชุดเกจ DEFI สปอร์ต",
+      "slug": "defi-gauge-sport",
+      "description": "ชุดเกจอินดิเคเตอร์ดีไซน์สปอร์ต สำหรับสายแต่งตัวจริง เพิ่มความเท่ให้ห้องโดยสาร",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_cab2793074064f2b946b2eeca47147b9~mv2.jpg",
+      "price": null,
+      "category": "accessories",
+      "sort_order": 1
+    },
+    {
+      "name": "ของแต่ง MARVEL Edition",
+      "slug": "marvel-edition",
+      "description": "ชุดอุปกรณ์ตกแต่งลิขสิทธิ์ MARVEL เติมลุคพิเศษให้รถคันโปรด",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_ba36c17d3af64ca5a504fb556a76586f~mv2.jpg",
+      "price": null,
+      "category": "accessories",
+      "sort_order": 2
+    },
+    {
+      "name": "สติกเกอร์แต่ง 95V",
+      "slug": "sticker-95v",
+      "description": "สติกเกอร์ตกแต่งลาย 95V สำหรับสายแต่งภายนอก",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_47f693d589824f3b9d8707ba97ac1092~mv2.jpg",
+      "price": null,
+      "category": "accessories",
+      "sort_order": 3
+    },
+    {
+      "name": "อุปกรณ์ตกแต่งแท้อีซูซุ",
+      "slug": "genuine-accessories",
+      "description": "อุปกรณ์ตกแต่งและของแต่งแท้จากอีซูซุ ออกแบบมาเพื่อรถของคุณโดยเฉพาะ",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_7c0dfc0c80a14c87b84b5cd05c86c434~mv2.jpg",
+      "price": null,
+      "category": "genuine",
+      "sort_order": 4
+    },
+    {
+      "name": "ชุดแต่ง MINERVA",
+      "slug": "minerva-kit",
+      "description": "ชุดแต่งรอบคันดีไซน์ MINERVA ให้รถของคุณโฉบเฉี่ยวเหนือใคร",
+      "image_url": "https://static.wixstatic.com/media/4db7e2_add2021ea6f646a2abdbbccd5280a6e2~mv2.jpg",
+      "price": null,
+      "category": "accessories",
+      "sort_order": 5
+    },
+    {
+      "name": "ของที่ระลึกอีซูซุ",
+      "slug": "isuzu-merchandise",
+      "description": "สินค้าของที่ระลึกจากอีซูซุ สำหรับแฟนพันธุ์แท้อีซูซุ",
+      "image_url": "https://static.wixstatic.com/media/071634_37eaddb8f1d142a18d8cafb903c930de~mv2.jpg",
+      "price": null,
+      "category": "merchandise",
+      "sort_order": 6
+    }
+  ],
+  "vehicles_categories": [
+    { "key": "pickup", "label": "รถปิกอัพ", "page": "/pickup", "logo_url": "https://static.wixstatic.com/media/071634_60a3b0dc1c6e4a1786844acf2694d3bd~mv2.png" },
+    { "key": "suv", "label": "รถอเนกประสงค์", "page": "/mu-x", "logo_url": "https://static.wixstatic.com/media/071634_a96f77803a904ac494fdec3dca9982b3~mv2.png" },
+    { "key": "truck", "label": "รถบรรทุก", "page": "/truck", "logo_url": "https://static.wixstatic.com/media/071634_946e566ce20f4318b734c9285b38d324~mv2.png" }
+  ]
+}
